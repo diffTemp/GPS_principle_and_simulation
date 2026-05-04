@@ -1,0 +1,10 @@
+# MATLAB generated outputs
+results/*.mat
+results/*.png
+results/*.txt
+
+# MATLAB editor/runtime scratch files
+*.asv
+
+# Local Codex/OMX runtime state
+.omx/
